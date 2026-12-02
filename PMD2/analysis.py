@@ -147,3 +147,4 @@ def forecast(demand):
             pd.DataFrame(projections, columns=["zona","familia","semana","modelo","unidades"]),
             pd.DataFrame(selected, columns=["zona","familia","modelo","mae_validacion"]),
             pd.DataFrame(test_detail, columns=["zona","familia","modelo","semana","real","predicho","seleccionado"]))
+

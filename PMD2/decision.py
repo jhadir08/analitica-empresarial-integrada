@@ -135,3 +135,4 @@ def audit(test, threshold):
                              cobertura=float(sample.intervenir.mean()),
                              muestra_pequena=min(int(sample.churn.sum()),int(sample.churn.eq(0).sum()))<20))
     return pd.DataFrame(rows)
+
