@@ -202,3 +202,4 @@ def evaluate(sources, cases, run_luna=False):
                             sin_sustento=unsupported, latencia_ms=latency,
                             defecto="" if correct else ("respuesta fuera del alcance" if unsupported else "evidencia ausente o incompleta")))
     return results,llm_status,usage
+

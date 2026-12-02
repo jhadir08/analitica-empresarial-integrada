@@ -66,3 +66,4 @@ def query(body: Question, access_token: Annotated[str | None, Header(alias="X-PM
 
 
 app.mount("/", StaticFiles(directory=BASE / "frontend", html=True), name="frontend")
+
